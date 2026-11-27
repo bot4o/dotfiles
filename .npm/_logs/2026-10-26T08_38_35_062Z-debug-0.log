@@ -1,0 +1,45 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@12.2.1
+2 info using node@v22.23.4
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/bobbi/.cache/typescript/6.0/.npmrc
+5 silly config load:file:/home/bobbi/.npmrc
+6 silly config load:file:/etc/npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:/home/bobbi/.npm/_logs/2026-10-26T08_38_35_062Z-
+10 verbose logfile /home/bobbi/.npm/_logs/2026-10-26T08_38_35_062Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+14 silly packumentCache corgi:https://registry.npmjs.org/types-registry cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/npm 170ms
+16 http fetch GET 200 https://registry.npmjs.org/types-registry 166ms (cache updated)
+17 silly packumentCache corgi:https://registry.npmjs.org/types-registry set size:undefined disposed:false
+18 silly idealTree buildDeps
+19 silly fetch manifest types-registry@0.1.792
+20 silly packumentCache full:https://registry.npmjs.org/types-registry cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/types-registry 94ms (cache updated)
+22 silly packumentCache full:https://registry.npmjs.org/types-registry set size:undefined disposed:false
+23 silly placeDep ROOT types-registry@0.1.792 REPLACE for:  want: 0.1.792
+24 silly reify mark retired [ '/home/bobbi/.cache/typescript/6.0/node_modules/types-registry' ]
+25 silly reify moves {
+25 silly reify   '/home/bobbi/.cache/typescript/6.0/node_modules/types-registry': '/home/bobbi/.cache/typescript/6.0/node_modules/.types-registry-9W7Ran24'
+25 silly reify }
+26 silly audit bulk request {
+26 silly audit   '@types/react': [ '19.2.18' ],
+26 silly audit   csstype: [ '3.2.3' ],
+26 silly audit   'types-registry': [ '0.1.792' ]
+26 silly audit }
+27 http cache types-registry@https://registry.npmjs.org/types-registry/-/types-registry-0.1.792.tgz 1ms (cache hit)
+28 silly tarball no local data for types-registry@https://registry.npmjs.org/types-registry/-/types-registry-0.1.792.tgz. Extracting by manifest.
+29 http fetch GET 200 https://registry.npmjs.org/types-registry/-/types-registry-0.1.792.tgz 68ms (cache miss)
+30 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 186ms
+31 silly audit report {}
+32 silly CHANGE node_modules/types-registry
+33 verbose cwd /home/bobbi/.cache/typescript/6.0
+34 verbose os Linux 7.0.13-arch1-1
+35 verbose node v22.23.4
+36 verbose npm  v12.2.1
+37 verbose exit 0
+38 info ok

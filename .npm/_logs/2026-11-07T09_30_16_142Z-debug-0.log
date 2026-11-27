@@ -1,0 +1,37 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@12.2.1
+2 info using node@v22.23.4
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/bobbi/.cache/typescript/6.0/.npmrc
+5 silly config load:file:/home/bobbi/.npmrc
+6 silly config load:file:/etc/npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:/home/bobbi/.npm/_logs/2026-11-07T09_30_16_142Z-
+10 verbose logfile /home/bobbi/.npm/_logs/2026-11-07T09_30_16_142Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+14 silly packumentCache corgi:https://registry.npmjs.org/types-registry cache-miss
+15 http cache https://registry.npmjs.org/types-registry 21ms (cache hit)
+16 silly packumentCache corgi:https://registry.npmjs.org/types-registry set size:639304 disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest types-registry@0.1.793
+19 silly packumentCache full:https://registry.npmjs.org/types-registry cache-miss
+20 http cache https://registry.npmjs.org/types-registry 9ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/types-registry set size:1396404 disposed:false
+22 silly placeDep ROOT types-registry@0.1.793 REPLACE for:  want: 0.1.793
+23 silly reify moves {}
+24 silly audit bulk request {
+24 silly audit   '@types/react': [ '19.2.18' ],
+24 silly audit   csstype: [ '3.2.3' ],
+24 silly audit   'types-registry': [ '0.1.793' ]
+24 silly audit }
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 256ms
+26 silly audit report {}
+27 verbose cwd /home/bobbi/.cache/typescript/6.0
+28 verbose os Linux 7.0.13-arch1-1
+29 verbose node v22.23.4
+30 verbose npm  v12.2.1
+31 verbose exit 0
+32 info ok
