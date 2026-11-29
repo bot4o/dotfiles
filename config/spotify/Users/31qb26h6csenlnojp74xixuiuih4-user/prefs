@@ -1,0 +1,13 @@
+audio.equalizer.high_shelf_gain_v2=671088640
+audio.equalizer.low_mid_peak_gain_v2=-391915766
+audio.equalizer_v2=true
+audio.equalizer.high_mid_peak_gain_v2=-268435456
+audio.sync_bitrate_enumeration=5
+connect.mdns_devices="[{\"created_timestamp\":1786714496,\"device_id\":\"502778c02042fcd0d976c84f8685dd447685638a\",\"device_info\":{\"addresses\":[\"192.168.0.2\",\"192.168.122.1\"],\"availability\":\"any\",\"brand_display_name\":\"librespot\",\"client_id\":\"65b708073fc0480ea92a077233ca87bd\",\"device_type\":\"speaker\",\"get_info_json\":\"{\\\"accountReq\\\":\\\"PREMIUM\\\",\\\"activeUser\\\":\\\"31qb26h6csenlnojp74xixuiuih4\\\",\\\"aliases\\\":[],\\\"availability\\\":\\\"\\\",\\\"brandDisplayName\\\":\\\"librespot\\\",\\\"clientID\\\":\\\"65b708073fc0480ea92a077233ca87bd\\\",\\\"deviceID\\\":\\\"502778c02042fcd0d976c84f8685dd447685638a\\\",\\\"deviceType\\\":\\\"Speaker\\\",\\\"groupStatus\\\":\\\"NONE\\\",\\\"libraryVersion\\\":\\\"0.8.0\\\",\\\"modelDisplayName\\\":\\\"librespot\\\",\\\"productID\\\":0,\\\"publicKey\\\":\\\"sDdbtgV0jrH1OIC2FiHQkkHetk02wlPSwMR4exKLNx/EwXlH63mtGqFzp9QkIxC7W4IPMFFCW0T6WkBDe+V9iPpcwGjW43UdqWxybsP2Lbb8boL/Z7/URXSkU7t6J5nj\\\",\\\"remoteName\\\":\\\"Spotifyd@bobbi\\\",\\\"resolverVersion\\\":\\\"1\\\",\\\"scope\\\":\\\"streaming\\\",\\\"spotifyError\\\":0,\\\"status\\\":101,\\\"statusString\\\":\\\"OK\\\",\\\"supported_capabilities\\\":1,\\\"supported_drm_media_formats\\\":[],\\\"tokenType\\\":\\\"default\\\",\\\"version\\\":\\\"2.9.0\\\"}\",\"group_status\":\"NONE\",\"is_group\":false,\"library_version\":\"0.8.0\",\"model_display_name\":\"librespot\",\"product_id\":\"0\",\"resolver_version\":\"1\",\"scope\":\"streaming\",\"should_send_wol\":false,\"token_type\":\"default\"},\"discovery_name\":\"Spotifyd@bobbi._spotify-connect._tcp.local\",\"display_name\":\"Spotifyd@bobbi\",\"hostname\":\"bobbi.local\",\"last_seen\":1786822199,\"page_uri\":\"/\",\"port\":37475,\"public_ip\":\"62.73.123.79\",\"required_device_info\":{\"public_key\":\"sDdbtgV0jrH1OIC2FiHQkkHetk02wlPSwMR4exKLNx/EwXlH63mtGqFzp9QkIxC7W4IPMFFCW0T6WkBDe+V9iPpcwGjW43UdqWxybsP2Lbb8boL/Z7/URXSkU7t6J5nj\",\"remote_name\":\"Spotifyd@bobbi\",\"version\":\"2.9.0\"},\"ttl\":60,\"txt_records\":{\"CPath\":\"/\",\"VERSION\":\"1.0\"},\"verified_ip_idx\":0}]"
+connect.dial_devices="[]"
+audio.play_bitrate_non_metered_migrated=true
+audio.equalizer.high_peak_gain_v2=415180172
+ui.hide_hpto=true
+audio.equalizer.low_peak_gain_v2=1011106884
+audio.loudness.environment=2
+audio.equalizer.low_shelf_gain_v2=1238382236

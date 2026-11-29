@@ -1,0 +1,25 @@
+2026-04-30 18:42:38 WARNING config.py:250 No configuration file could be found or read
+2026-04-30 18:42:38 INFO server.py:234 GNS3 server version 3.0.6
+2026-04-30 18:42:38 INFO server.py:236 Copyright (c) 2007-2026 GNS3 Technologies Inc.
+2026-04-30 18:42:38 WARNING server.py:247 Compute authentication is enabled with username 'gns3' and a randomly generated password. Please set a password in the config file if this compute is to be used by an external controller
+2026-04-30 18:42:38 INFO server.py:257 Running with Python 3.14.4 and has PID 934118
+2026-04-30 18:42:38 INFO server.py:87 Current locale is en_US.UTF-8
+2026-04-30 18:42:38 INFO server.py:275 Using system certificate store for SSL connections
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.schemas
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.tables
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.types
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.constraints
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.defaults
+2026-04-30 18:42:39 INFO plugins.py:37 setup plugin alembic.autogenerate.comments
+2026-04-30 18:42:39 INFO server.py:288 Starting server on 0.0.0.0:3080
+2026-04-30 18:42:40 CRITICAL server.py:324 Critical error while running the server: 'FastAPI' object has no attribute 'add_event_handler'
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/gns3server/server.py", line 289, in run
+    from gns3server.api.server import app
+  File "/usr/lib/python3.14/site-packages/gns3server/api/server.py", line 84, in <module>
+    app = get_application()
+  File "/usr/lib/python3.14/site-packages/gns3server/api/server.py", line 74, in get_application
+    application.add_event_handler("startup", tasks.create_startup_handler(application))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FastAPI' object has no attribute 'add_event_handler'. Did you mean: 'add_exception_handler'?
+2026-04-30 18:42:40 INFO server.py:329 Remove PID file /home/bobbi/.config/GNS3/3.0/gns3_server.pid

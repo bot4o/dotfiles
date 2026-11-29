@@ -1,0 +1,9 @@
+[Unit]
+Description=Manually triggered X11 graphical session
+BindsTo=graphical-session.target
+Before=xdg-desktop-portal.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/systemctl --user set-environment XDG_SESSION_TYPE=x11

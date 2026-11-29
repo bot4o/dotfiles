@@ -1,0 +1,9 @@
+2026-05-02 15:34:25.598 [info] StorageMainService: creating application shared storage
+2026-05-02 15:34:25.598 [info] StorageMainService: creating application shared storage with local application storage fallback
+2026-05-02 15:34:25.622 [info] [shared storage] Creating shared storage database at '/home/bobbi/.vscode-oss-shared/sharedStorage/state.vscdb' (wasCreated: true)
+2026-05-02 15:34:25.623 [info] [shared storage] Initializing fallback application storage (type: local, path: /home/bobbi/.config/Code - OSS/User/globalStorage/state.vscdb)
+2026-05-02 15:34:25.654 [info] [shared storage] Fallback application storage initialized with 52 items
+2026-05-02 15:34:25.655 [info] update#setState disabled
+2026-05-02 15:34:25.656 [info] update#ctor - updates are disabled as there is no update URL
+2026-05-02 15:34:29.106 [info] Extension host with pid 156810 exited with code: 0, signal: unknown.
+2026-05-02 15:34:29.158 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 156779]: crashed with code 15 and reason 'killed'

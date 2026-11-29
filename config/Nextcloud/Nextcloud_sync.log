@@ -1,0 +1,121 @@
+/home/bobbi/Nextcloud/
+# timestamp | duration | file | instruction | dir | modtime | etag | size | fileId | status | errorString | http result code | other size | other modtime | X-Request-ID
+#=#=#=# Syncrun started 2026-01-11T21:11:59Z
+#=#=#=#=# Propagation starts 2026-01-11T21:11:59Z (last step: 672 msec, total: 672 msec)
+||Obsidian_Vault|8|2|1768165597|696410dd8be2c|0|00000217octcxd9i6aja|13||0|0|0||
+||Obsidian_Vault/.obsidian|8|2|1768165564|696410bd28396|0|00000295octcxd9i6aja|13||0|0|0||
+21:11:59||Obsidian_Vault/.obsidian/app (conflict 2025-12-17-13-33-37).json|8|2|1765963972|2f6b696e53501201ab00514cdab00e28|564|00000296octcxd9i6aja|13||200|0|0|2f5e5738-4953-4c3d-b908-62396a7fe398|
+21:11:59||Obsidian_Vault/.obsidian/app.json.conflict2|8|2|1755821628|d9945e40ad023bf38937a0ae75cf8ca4|362|00000298octcxd9i6aja|13||200|0|0|ee82338a-2c4e-4e0e-aa64-3a763fe049d6|
+21:11:59||Obsidian_Vault/.obsidian/app.json|8|2|1768078098|8187efa4e6636673e02fcb47b416b872|691|00000302octcxd9i6aja|13||200|0|0|66678d36-fb7d-4cec-aa8c-a8c0c1179a0a|
+21:11:59||Obsidian_Vault/.obsidian/app.json.conflict3|8|2|1756085660|11279e16d917e55fbf50a441263c598a|362|00000299octcxd9i6aja|13||200|0|0|57d4a191-f616-48b5-a214-278643351bed|
+21:11:59||Obsidian_Vault/.obsidian/app.json.conflict1|8|2|1756085646|ad40136042100fef9757cd76a2ef5895|361|00000297octcxd9i6aja|13||200|0|0|7a1eec00-0b15-4112-9072-2e9bb26f56ea|
+||Obsidian_Vault/.trash|8|2|1768165539|696410a39099f|0|00000235octcxd9i6aja|13||0|0|0||
+21:12:00||Obsidian_Vault/.obsidian/app.json.conflict4|8|2|1756108208|594ad4ab76df6d72479a0fa9501db8d1|47|00000300octcxd9i6aja|13||200|0|0|1e440bdc-0f4e-414b-bc55-03495824da4e|
+21:12:00||Obsidian_Vault/.obsidian/app.json.conflict5|8|2|1756110386|b0609a0aac3979c5bc1b17b8da3b691f|2|00000301octcxd9i6aja|13||200|0|0|d9d4f3e5-02e4-449f-a91d-e382a21543c3|
+21:12:00||Obsidian_Vault/.obsidian/app.json.conflict6|8|2|1756110176|8f9736017c98e75ec040ee80219ffac4|227|00000303octcxd9i6aja|13||200|0|0|8c6b2695-3048-432c-a96d-845e11014a24|
+21:12:00||Obsidian_Vault/.trash/1016.md|8|2|1757521386|92611b89f9069f15479e10020c603af6|0|00000237octcxd9i6aja|13||200|0|0|77fe90c3-3f89-461d-9035-0b4ca13b96f5|
+21:12:00||Obsidian_Vault/.trash/Groceries.md|8|2|1759154800|8972cc4f289a9ba6ea18a271e959a91a|200|00000241octcxd9i6aja|13||200|0|0|6de81dd6-f77a-48fb-add6-e4bfafe534a8|
+21:12:00||Obsidian_Vault/.trash/SQL консултация.md|8|2|1751878058|f64906f5cce9a28dac0f3269995e78b9|23|00000243octcxd9i6aja|13||200|0|0|efb8e6c7-d4d8-492b-b890-bf1ae2ef6ce8|
+21:12:00||Obsidian_Vault/.trash/Untitled 1.md|8|2|1746331766|adbef19dc5120bf151baa17bf38a1d66|0|00000245octcxd9i6aja|13||200|0|0|07d57e55-c864-4099-a962-a6ad21c0d824|
+21:12:00||Obsidian_Vault/.trash/Untitled 1 2.md|8|2|1759586884|0d278505eb8893820b10b44946053fd0|0|00000244octcxd9i6aja|13||200|0|0|d0583611-d869-4062-a07f-4a47a22a0292|
+21:12:00||Obsidian_Vault/.trash/Untitled 2.md|8|2|1757520840|baac45b62c38b01e133c9cfe7d7b8c57|0|00000246octcxd9i6aja|13||200|0|0|cd228171-75d0-493c-adef-ab48a801b833|
+21:12:00||Obsidian_Vault/.trash/Untitled 3.md|8|2|1757927514|0dbd940d5c38be1d2898116c16987b85|0|00000247octcxd9i6aja|13||200|0|0|4188a083-2b68-4644-9f38-3dcfbbd72129|
+21:12:00||Obsidian_Vault/.trash/Untitled 4.md|8|2|1758108758|e5e152329b72c619f4bd97260ecd5a95|0|00000248octcxd9i6aja|13||200|0|0|5b35fcba-2ebd-447e-9c8e-4a8edbae57f8|
+21:12:00||Obsidian_Vault/.trash/Untitled 6.md|8|2|1760490722|4bff1474a4cd624fdca6ab593062dd01|0|00000249octcxd9i6aja|13||200|0|0|c2955d0a-36d2-442a-a35d-e84f150115e8|
+21:12:00||Obsidian_Vault/.trash/Untitled 5.md|8|2|1759301966|ce2be167d748e8888a93af6f1bd8ba12|1|00000250octcxd9i6aja|13||200|0|0|e370d0c8-f440-4922-85b1-fe6ff083fb3c|
+21:12:00||Obsidian_Vault/.trash/Untitled.md|8|2|1756865642|9cef5b7e7bf3925a5f36ed0b1be4cf4a|0|00000252octcxd9i6aja|13||200|0|0|912446f1-d1a3-443c-9bd6-f2544e095721|
+21:12:00||Obsidian_Vault/.trash/bruh 2.md|8|2|1747460304|604988c423e0dba2eb6b364823ae7531|0|00000251octcxd9i6aja|13||200|0|0|05466284-77c2-4b43-90da-55c59357a5fb|
+21:12:00||Obsidian_Vault/.trash/bruh.md|8|2|1746621050|d298d53ee6e772df1a920ac8642a1522|0|00000253octcxd9i6aja|13||200|0|0|73763dee-249d-45fe-9b0b-83f9f4d2cf06|
+21:12:00||Obsidian_Vault/.trash/lection_1.md|8|2|1760490954|59bd57ff9fda7c386608dd71aa303ae8|0|00000254octcxd9i6aja|13||200|0|0|9feefcab-db66-4d9a-bbf6-022316aa0d12|
+21:12:00||Obsidian_Vault/.trash/lection_2 2.md|8|2|1760490980|bbcd097b16a34288cfc072029b44986c|0|00000256octcxd9i6aja|13||200|0|0|4d86e666-1239-4123-a082-f46b220178f4|
+21:12:00||Obsidian_Vault/.trash/temp.md|8|2|1759194046|2d1e5589814348db80989b263a03cb4d|1115|00000257octcxd9i6aja|13||200|0|0|beee1a02-ae7e-47a5-af4b-69a56e0d0576|
+21:12:00||Obsidian_Vault/.trash/lection_2.md|8|2|1760490940|999c7810e6d38bbfb5361ec26fc7458c|0|00000255octcxd9i6aja|13||200|0|0|2d1f0171-ed87-41d3-857c-99f9d4104d3f|
+21:12:01||Obsidian_Vault/.trash/temporary.md|8|2|1750675368|11f8512dfa7692d962d95c15dd3f43b8|5124|00000258octcxd9i6aja|13||200|0|0|5ed517e6-6c1f-4a26-acbe-d8489ee06b77|
+21:12:01||Obsidian_Vault/.trash/test for syncinc 2.md|8|2|1755750672|d60ebed88ad41cf19ea6c38bb7d810f2|10|00000260octcxd9i6aja|13||200|0|0|43794911-7812-457b-8564-fd5ec367ef24|
+21:12:01||Obsidian_Vault/.trash/test for syncinc.md|8|2|1755750672|2b5d6a63075ae0c514127d8852d3727d|10|00000259octcxd9i6aja|13||200|0|0|c02e209d-31a0-468f-a7d2-74ac3a2a99e3|
+21:12:01||Obsidian_Vault/.trash/testing.md|8|2|1750434588|8aa72cdbe4592dc83d2d78ebac08d9d1|15|00000263octcxd9i6aja|13||200|0|0|f1926dcf-46c8-464c-86b7-755dae28db27|
+21:12:01||Obsidian_Vault/.trash/Бананови палачинки.md|8|2|1757520762|6491b20d33c62f828ca149f819891b38|35|00000266octcxd9i6aja|13||200|0|0|0358987e-7ee9-42f4-bdcf-8f813f5cbbd6|
+||Obsidian_Vault/00 - rough notes|8|2|1768165506|69641083067e1|0|00000225octcxd9i6aja|13||0|0|0||
+21:12:01||Obsidian_Vault/.trash/Бар ХЕЙ.md|8|2|1748499662|fc4790d5747ea3c0f665ca4248942c80|136|00000268octcxd9i6aja|13||200|0|0|d86e44b6-29b5-4630-bafc-1c92bc7f8782|
+21:12:01||Obsidian_Vault/.trash/РД.md|8|2|1751778154|784ee2ba4fc19a6d9319ede6f7c3d65f|434|00000267octcxd9i6aja|13||200|0|0|b0e2b678-0089-4966-a2cd-ee6b5685d5a1|
+21:12:01||Obsidian_Vault/.trash/лекция 12.md|8|2|1762844666|10dd70114a3712a3ebbf0a53bf083558|0|00000269octcxd9i6aja|13||200|0|0|b58a8d43-bedb-45b9-a164-93b2eaa146a1|
+21:12:01||Obsidian_Vault/.trash/резюме на курсов проект.md|8|2|1736133054|8f9ef681533d48de8133939235e63d68|1|00000271octcxd9i6aja|13||200|0|0|86709845-b5b0-4545-97a5-e8a5c15c19a6|
+21:12:01||Obsidian_Vault/00 - rough notes/DeGoogle.md|8|2|1767674641|f83a4a85f79ae2a690154f41ba8d63ec|637|00000229octcxd9i6aja|13||200|0|0|1b53bdbf-8ecc-4005-8dea-fe79cfe19829|
+21:12:01||Obsidian_Vault/00 - rough notes/Nextcloud Cloudflare tunnel.md|8|2|1767643621|caf305b236eacaed7ea00bce20a9b7cc|1644|00000228octcxd9i6aja|13||200|0|0|dc4ed002-a044-4bc6-ab63-25f1a45eaf3d|
+||Obsidian_Vault/01 - source material|8|2|1768165553|696410b231c41|0|00000233octcxd9i6aja|13||0|0|0||
+||Obsidian_Vault/01 - source material/Books|8|2|1768165511|696410874e3e9|0|00000234octcxd9i6aja|13||0|0|0||
+21:12:01||Obsidian_Vault/00 - rough notes/Portfolio.md|8|2|1762798514|055f7634dd71c520b34b7d52ec66f051|2571|00000230octcxd9i6aja|13||200|0|0|9087115f-46e6-45fd-b96b-f5b01b1b54bf|
+21:12:01||Obsidian_Vault/00 - rough notes/HackTheBox.md|8|2|1764354626|4e69edecdd2667f0950c0e239c22419d|334|00000227octcxd9i6aja|13||200|0|0|bf8732a7-46e7-42f4-b85c-66d16c4af868|
+21:12:01||Obsidian_Vault/00 - rough notes/Seperate email addresses.md|8|2|1767442898|0c66dbebc6741b6f86f54a3307cf26e3|199|00000232octcxd9i6aja|13||200|0|0|dfe5c6cc-e3a5-435c-be60-96af74d7b66f|
+||Obsidian_Vault/01 - source material/Other|8|2|1768165553|696410b231c41|0|00000274octcxd9i6aja|13||0|0|0||
+21:12:01||Obsidian_Vault/00 - rough notes/Things to learn for CTFs.md|8|2|1765729112|5c39eb3c0f4af5d0014f0229c68d0c17|139|00000231octcxd9i6aja|13||200|0|0|fe0a61a2-94e2-43ee-a9b9-82419a0fa507|
+||Obsidian_Vault/01 - source material/Other/CCNA|8|2|1768165550|696410aeb9971|0|00000276octcxd9i6aja|13||0|0|0||
+21:12:02||Obsidian_Vault/01 - source material/Books/Да мислиш като Аристотел.md|8|2|1757834170|712716e6559db3e8847cabda646c5b4f|171|00000236octcxd9i6aja|13||200|0|0|ee7a5886-f9fd-4d18-b3f9-7813ab8a091e|
+21:12:02||Obsidian_Vault/01 - source material/Books/Практически наръчник по системно и мрежово администриране Windows Server 2022.md|8|2|1763527224|3caf9cac2adc2e5e0a6816a200d0f69b|247|00000238octcxd9i6aja|13||200|0|0|48e0e84d-08da-4104-9e85-b35b6e86e9b5|
+21:12:02||Obsidian_Vault/01 - source material/Other/CCNA/Модул 10.md|8|2|1765818932|2d53d6189470f5f661d79ae798951637|1390|00000277octcxd9i6aja|13||200|0|0|789a24a9-ceac-41de-a7cf-f3399c237c92|
+||Obsidian_Vault/01 - source material/Other/Zettelkasten|8|2|1768165553|696410b231c41|0|00000286octcxd9i6aja|13||0|0|0||
+21:12:02||Obsidian_Vault/01 - source material/Other/CCNA/Модул 6 и Модул 7.md|8|2|1764761566|fdfbbfaaac82b62301b3737a5b349108|3096|00000281octcxd9i6aja|13||200|0|0|abafea79-0821-4205-a50f-cf1be4f2fdd0|
+21:12:02||Obsidian_Vault/01 - source material/Other/CCNA/Модул 3.md|8|2|1763549270|293200b157ae4b6d75d9a4455f5551f1|4083|00000278octcxd9i6aja|13||200|0|0|fa84319e-33ca-4425-8405-3ee06243128a|
+||Obsidian_Vault/01 - source material/Videos|8|2|1768165532|6964109d07e61|0|00000261octcxd9i6aja|13||0|0|0||
+21:12:02||Obsidian_Vault/01 - source material/Other/CCNA/Модул 8, 9.md|8|2|1765972184|d49cbcb70d4a26f0669858638b919831|2327|00000283octcxd9i6aja|13||200|0|0|266fc052-abb7-4d47-a3c3-cb5933c5c31b|
+21:12:02||Obsidian_Vault/01 - source material/Other/CCNA/модул 4.md|8|2|1767876222|d23aebda1c9809cd95d18c9fc934ba47|2195|00000285octcxd9i6aja|13||200|0|0|5dfd2479-26b8-431d-85a7-2e2fe3263291|
+21:12:02||Obsidian_Vault/01 - source material/Videos/5 Things You Should NEVER Tell Anyone.md|8|2|1762783208|2f97ef705b565aa482ace9d020532791|997|00000265octcxd9i6aja|13||200|0|0|da110bae-7675-486f-b46f-00a942529c29|
+||Obsidian_Vault/02 - tags|8|2|1768165597|696410dd8be2c|0|00000304octcxd9i6aja|13||0|0|0||
+21:12:02||Obsidian_Vault/01 - source material/Other/Zettelkasten/Pasted image 20251108132709.png|8|2|1762594028|b1574733394f40a522558bc41378a484|200385|00000289octcxd9i6aja|13||200|0|0|ef5e080f-213b-47b6-aa6e-c66db9fbbd58|
+21:12:02||Obsidian_Vault/01 - source material/Other/Zettelkasten/Zettelkasten.md|8|2|1762594030|4fe82e68df4ab90ca3c632eb58f48932|739|00000290octcxd9i6aja|13||200|0|0|d4d99383-e77f-4713-99b8-a23be6abf13b|
+21:12:02||Obsidian_Vault/01 - source material/Videos/Roadmap 2025.md|8|2|1757834214|c976171619898ac51a3ea05ed9bba9c1|1113|00000262octcxd9i6aja|13||200|0|0|33250135-99d3-4981-b6f4-24e01d26a807|
+21:12:02||Obsidian_Vault/01 - source material/Videos/everything you need to know about getting a cybersecurity job.md|8|2|1757834214|4898f936a40931cf7503203625caf974|1774|00000264octcxd9i6aja|13||200|0|0|aa2bf31c-7202-4c69-a0e9-a6e83c06eb72|
+21:12:02||Obsidian_Vault/02 - tags/1033.md|8|2|1765727208|599eeafa5052eb26b53377e06df207b6|0|00000305octcxd9i6aja|13||200|0|0|c59b64bd-9bda-4312-9994-7105a825fbc1|
+21:12:02||Obsidian_Vault/02 - tags/1034.md|8|2|1765728878|2bef128f2d7599fd701635ebbfae1421|6|00000312octcxd9i6aja|13||200|0|0|38b1ca7e-7b67-4def-a192-dd0e8e3d5f09|
+21:12:02||Obsidian_Vault/02 - tags/1035.md|8|2|1765728878|dca9c1d0420b833747eb06aa253444b8|0|00000307octcxd9i6aja|13||200|0|0|848f3517-e0d2-433c-bd6c-c83815e24559|
+21:12:02||Obsidian_Vault/02 - tags/1036.md|8|2|1765728882|f9e37de63228780b713fccc6ba236868|0|00000306octcxd9i6aja|13||200|0|0|1bd91e12-b047-4c97-9687-db9b53c10759|
+21:12:03||Obsidian_Vault/02 - tags/Bash.md|8|2|1765336402|50dd28685933a7aee592c4ef3dfc7f3c|0|00000310octcxd9i6aja|13||200|0|0|c11e74a2-e362-48af-836f-4c7cb7fb0c8c|
+21:12:03||Obsidian_Vault/02 - tags/1039.md|8|2|1765727016|03f9390429e28e1e5f355b6956c107cc|0|00000309octcxd9i6aja|13||200|0|0|e3425044-2b6f-4956-af63-a617d03575c7|
+21:12:02||Obsidian_Vault/02 - tags/1037.md|8|2|1765728884|3d9a652e5dcc3a21b3313bde602b19e9|0|00000308octcxd9i6aja|13||200|0|0|94e07156-9236-4822-9543-b6935d9054c8|
+21:12:02||Obsidian_Vault/02 - tags/1038.md|8|2|1765728542|7f3f9d8b4cf337d145a014885f330578|0|00000311octcxd9i6aja|13||200|0|0|8ccb0c26-6369-49d7-922b-7db948f10259|
+||Obsidian_Vault/03 - indexes|8|2|1768165491|6964107304e4e|0|00000218octcxd9i6aja|13||0|0|0||
+||Obsidian_Vault/05 - excalidraw|8|2|1768165498|6964107b12f96|0|00000219octcxd9i6aja|13||0|0|0||
+21:12:03||Obsidian_Vault/02 - tags/Beliefs.md|8|2|1763527676|7e84a7c3e50ec0c588bedaf28a82151b|18|00000313octcxd9i6aja|13||200|0|0|2c8d0533-56b5-4af7-b7eb-6431a67c8745|
+21:12:03||Obsidian_Vault/02 - tags/Bruteforce.md|8|2|1765336386|755fafa3ff04cc76f1416b4971ce4044|0|00000314octcxd9i6aja|13||200|0|0|3a863e8d-c093-4ccf-97e2-c2ec38b7c3b5|
+||Obsidian_Vault/07 - Templates|8|2|1768165501|6964107e05516|0|00000220octcxd9i6aja|13||0|0|0||
+21:12:03||Obsidian_Vault/02 - tags/C.md|8|2|1765336422|5b04cd20707ae180279c73b78d59b0ee|354|00000315octcxd9i6aja|13||200|0|0|8db543d4-7b42-4be4-97e5-248ef2f0e0e1|
+21:12:03||Obsidian_Vault/02 - tags/C++.md|8|2|1765336432|46b688db109c0a64f3d23c47025fac56|70|00000316octcxd9i6aja|13||200|0|0|f68eea97-c8bf-455e-956e-1e479007e528|
+21:12:03||Obsidian_Vault/05 - excalidraw/Drawing 2024-10-01 18.28.47.excalidraw.md|8|2|1727789914|fff25a28b41c25185963271d5557ef92|54796|00000222octcxd9i6aja|13||200|0|0|04eac276-7e72-4be4-906e-4abe3eb8de3c|
+||Obsidian_Vault/copilot|8|2|1768165557|696410b6089ca|0|00000239octcxd9i6aja|13||0|0|0||
+||Obsidian_Vault/copilot/copilot-conversations|8|2|1768165513|6964108a4549b|0|00000240octcxd9i6aja|13||0|0|0||
+||Obsidian_Vault/copilot/copilot-custom-prompts|8|2|1768165557|696410b6089ca|0|00000270octcxd9i6aja|13||0|0|0||
+21:12:03||Obsidian_Vault/05 - excalidraw/Drawing 2025-05-12 10.06.57.excalidraw.md|8|2|1747024294|302a26c749de9281f41aac57d2fba2bc|76031|00000223octcxd9i6aja|13||200|0|0|2ec18a9a-8ce8-466c-b117-f4620a816e66|
+21:12:03||Obsidian_Vault/07 - Templates/Main note.md|8|2|1764949880|438c27078695bcd6fa493014512f9b4d|70|00000224octcxd9i6aja|13||200|0|0|e922a5ac-820e-4dc7-b832-0c609b38436a|
+21:12:03||Obsidian_Vault/07 - Templates/Tags or index.md|8|2|1762595984|3e5a306df947e3e1e0294cfbdf66265d|0|00000226octcxd9i6aja|13||200|0|0|7a874257-b8a8-4c22-8141-b260576d0a99|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Emojify.md|8|2|1764132366|f3e55bdfc3f8d9238e68e1daf390b818|470|00000273octcxd9i6aja|13||200|0|0|8041b23a-0ae5-4d6c-9068-63bd18a3bab1|
+21:12:03||Obsidian_Vault/copilot/copilot-conversations/Are_you_able_to_help_me_why_my_answers_are@20251126_084829.md|8|2|1764132510|e7efa71108afe40c72706a83885cb645|647|00000242octcxd9i6aja|13||200|0|0|f17a2ce6-b148-461b-a6f7-4baaa3d4bdfe|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Fix grammar and spelling.md|8|2|1764132366|05118c7fe4345684a2e3b32d170a2526|350|00000275octcxd9i6aja|13||200|0|0|9a4c7ce1-cfd5-4368-bcd6-713abef1895b|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Explain like I am 5.md|8|2|1764132366|6b39e874157d77066bcd20d5df491995|388|00000272octcxd9i6aja|13||200|0|0|5f7042c2-8573-47f5-9147-a9a4e13d9a02|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Generate table of contents.md|8|2|1764132366|5ae3493fbd278e9c3ef7b6f5bdb16b08|357|00000280octcxd9i6aja|13||200|0|0|c399ac16-d884-4b16-bf02-1b3226d9f6fd|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Make longer.md|8|2|1764132366|013ce5b6d652617af5e3e16e231d255f|379|00000282octcxd9i6aja|13||200|0|0|183d8291-bc15-494c-a9b6-3eea765ad8f7|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Generate glossary.md|8|2|1764132366|fcbf37ba281ecf2b759ddb73770ce161|353|00000279octcxd9i6aja|13||200|0|0|81704aec-959e-4dae-9f37-89d8b0bf4216|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Make shorter.md|8|2|1764132366|6650699ffda432b5dff9dbb8a0844d90|373|00000284octcxd9i6aja|13||200|0|0|1ac4dfc5-7059-49db-a3a2-840140265c35|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Remove URLs.md|8|2|1764132366|122ccdb2090577392e907459fdc1ba58|347|00000287octcxd9i6aja|13||200|0|0|ea14f701-a4c6-497f-b863-f62bbdd56578|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Rewrite as tweet thread.md|8|2|1764132366|9fbf3ba49a37d65f90d7de157f0f4c26|500|00000288octcxd9i6aja|13||200|0|0|444ae82c-aa36-4b6a-9669-3087a8078b4d|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Summarize.md|8|2|1764132366|fb7e0c7114b31b0e96f39b478ec6dd54|307|00000293octcxd9i6aja|13||200|0|0|f886b571-355f-4c3a-a07f-fa7fc892ab61|
+||Photos|8|2|1768153671|6963e24800659|0|00000060octcxd9i6aja|13||0|0|0||
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Rewrite as tweet.md|8|2|1764132366|6f1d434c79e3cd97f9034b5511ce3308|376|00000291octcxd9i6aja|13||200|0|0|b29b3d04-a8f7-46e2-b64e-d51cffa2dc30|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Simplify.md|8|2|1764132366|9fe12d8f66464cb04a717f282ca1806f|370|00000292octcxd9i6aja|13||200|0|0|782bff9a-4730-4133-bab4-ae6c31ba88c6|
+21:12:03||Obsidian_Vault/copilot/copilot-custom-prompts/Translate to Chinese.md|8|2|1764132366|c05382bcfb8fedfd76689f1d16eb8557|369|00000294octcxd9i6aja|13||200|0|0|e22db21c-2f8a-4e21-865c-ec20d24f724b|
+21:12:04||Obsidian_Vault/.ttxfolder|8|2|1736404718|3fe9d66d027de31dba9e29bfbb7f7aa6|88|00000221octcxd9i6aja|13||200|0|0|23f05083-975a-4a83-bdf4-7f561a1158a4|
+21:12:04||Photos/Birdie.jpg|8|2|1768153671|117c16dd8133a94153e6bac6d34ca80e|593508|00000066octcxd9i6aja|13||200|0|0|5ecd5c23-4329-48d0-b11b-4a1df657e23a|
+21:12:04||Photos/Frog.jpg|8|2|1768153671|ee308d472f0c9de0475a2dd34d91ab47|457744|00000067octcxd9i6aja|13||200|0|0|affd18aa-2e7f-4c85-8c9f-31dd4f415115|
+21:12:04||Photos/Gorilla.jpg|8|2|1768153671|0100176b1d7ce93157cef4da4193704d|474653|00000065octcxd9i6aja|13||200|0|0|758f0d74-9fca-4364-b43d-e883cb136255|
+21:12:04||Photos/Readme.md|8|2|1768153670|9765b17e90ae0e5c92ec347e35588a0e|150|00000062octcxd9i6aja|13||200|0|0|70ce4bd0-997e-4783-a158-e79b0cf8f6a0|
+21:12:04||Photos/Nextcloud community.jpg|8|2|1768153671|4b0dc20eeaad12c46d3940f8a38d8f2b|797325|00000064octcxd9i6aja|13||200|0|0|9368f87d-f1bc-415f-b2ad-bcb2255798cd|
+21:12:04||Photos/Steps.jpg|8|2|1768153671|fd11aa6ca8e534bffb51668ba729a653|567689|00000068octcxd9i6aja|13||200|0|0|4b9b2737-179d-4f79-91db-d6062abd0a6d|
+21:12:04||Photos/Library.jpg|8|2|1768153671|9a81d5f2808bca292e1c0a8fff50ac8a|2170375|00000069octcxd9i6aja|13||200|0|0|bad51588-4f64-4161-91a7-4b37ec1a86ab|
+21:12:04||Photos/Toucan.jpg|8|2|1768153670|5379928e3ad04af53e68a2b21afe58cb|167989|00000061octcxd9i6aja|13||200|0|0|3dfd7c23-fe6c-4825-8562-436190baa2f1|
+21:12:04||Photos/Vineyard.jpg|8|2|1768153670|2448a777f9755de69b6b746466d16110|427030|00000063octcxd9i6aja|13||200|0|0|c2db2f44-cbe6-40de-9fce-70b052a128f4|
+21:12:04||Readme.md|8|2|1768153662|21e8ba0d2b98ec3d591abef5d52c2778|197|00000004octcxd9i6aja|13||200|0|0|bc4814f9-3d8d-44dd-8536-cdca3cba0106|
+21:12:04||Nextcloud.png|8|2|1768153661|a2ae9b7397bab2abe829bf119cd31dbf|50598|00000003octcxd9i6aja|13||200|0|0|2d71ef1c-0685-43bd-997c-1f78d98ed48f|
+21:12:05||Reasons to use Nextcloud.pdf|8|2|1768153662|9287e4e2ccc5e6f80c507c74e5dc3215|976625|00000005octcxd9i6aja|13||200|0|0|683d6e95-2335-4897-8303-3ef8e4162a88|
+21:12:05||Templates credits.md|8|2|1768153662|d0dad322c7fa7f2bfb7c3cae89548e7f|3168|00000006octcxd9i6aja|13||200|0|0|7382c233-b93f-49c6-9395-6b53a2a58cd2|
+21:12:04||Nextcloud intro.mp4|8|2|1768153662|42ea086b83d887172e1e85564603bfaf|3963036|00000007octcxd9i6aja|13||200|0|0|e97c86cf-3fb4-4127-a614-8b0d1d1974eb|
+21:12:04||Nextcloud Manual.pdf|8|2|1768153663|4e42fff7d7ca227f372ba06e81fe627d|22195408|00000013octcxd9i6aja|13||200|0|0|484ed9b4-67da-40e0-b164-168c6402f031|
+#=#=#=# Syncrun finished 2026-01-11T21:12:07Z (last step: 7704 msec, total: 8377 msec)

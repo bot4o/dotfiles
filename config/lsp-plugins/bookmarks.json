@@ -1,0 +1,16 @@
+/*
+ * This file contains list of bookmarked directories.
+ * 
+ */
+[
+    {
+        "path": "/home/bobbi/Documents",
+        "name": "Documents",
+        "origin": ["lsp", "gtk3"]
+    },
+    {
+        "path": "/home/bobbi/Downloads",
+        "name": "Downloads",
+        "origin": ["lsp", "gtk3"]
+    }
+]
