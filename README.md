@@ -66,15 +66,7 @@ sudo pacman -S stow
 Apply config:
 
 ```bash
-stow .
-```
-
-Or selectively:
-
-```bash
-stow zsh
-stow nvim
-stow qtile
+stow --target="HOME/.config" --restor config
 ```
 
 # 5. Shell setup
